@@ -690,10 +690,10 @@ export default function App() {
                 <div className="editorial-card p-6 bg-white border border-black/15 space-y-4">
                   <div className="flex items-center justify-between border-b border-black/10 pb-3">
                     <div>
-                      <span className="mono-meta text-[10px] text-neutral-400 block">ESE SECTION B • TABLE III</span>
+                      <span className="mono-meta text-[10px] text-neutral-400 block">BENCHMARK • TABLE III</span>
                       <h3 className="font-bold text-sm">MODEL PERFORMANCE COMPARISON</h3>
                     </div>
-                    <span className="mono-meta text-[11px] bg-black text-white px-2 py-0.5">CO3 / L4 EVAL</span>
+                    <span className="mono-meta text-[11px] bg-black text-white px-2 py-0.5">SCIQ N=200</span>
                   </div>
 
                   <div className="overflow-x-auto">
@@ -750,10 +750,10 @@ export default function App() {
                 <div className="editorial-card p-6 bg-white border border-black/15 space-y-4">
                   <div className="flex items-center justify-between border-b border-black/10 pb-3">
                     <div>
-                      <span className="mono-meta text-[10px] text-neutral-400 block">ESE SECTION B • TABLE IV</span>
+                      <span className="mono-meta text-[10px] text-neutral-400 block">BENCHMARK • TABLE IV</span>
                       <h3 className="font-bold text-sm">PROMPTING STRATEGY EVALUATION</h3>
                     </div>
-                    <span className="mono-meta text-[11px] bg-neutral-100 text-neutral-700 px-2 py-0.5">CO3 / L4 EVAL</span>
+                    <span className="mono-meta text-[11px] bg-neutral-100 text-neutral-700 px-2 py-0.5">SCIQ N=200</span>
                   </div>
 
                   <div className="overflow-x-auto">
@@ -803,74 +803,6 @@ export default function App() {
                   <p className="text-[11px] text-neutral-500 italic">
                     Structured psychometric prompting yields +18.3% grounding and +23.5% distractor quality over zero-shot.
                   </p>
-                </div>
-              </div>
-
-              {/* Course Outcomes & Bloom's Levels (CO1 to CO5) Rubric Coverage */}
-              <div className="editorial-card p-6 bg-white border border-black/15 space-y-4">
-                <div className="flex flex-col md:flex-row md:items-center justify-between border-b border-black/10 pb-3 gap-2">
-                  <div>
-                    <span className="mono-meta text-[10px] text-neutral-400 block">EXAMINATION REFORM COMPLIANCE</span>
-                    <h3 className="font-bold text-base">Course Outcomes & Bloom's Taxonomy Alignment (30 Marks Total)</h3>
-                  </div>
-                  <span className="mono-meta text-xs bg-black text-white px-3 py-1 font-mono">5 COs • 6 MARKS EACH = 30 MARKS</span>
-                </div>
-
-                <div className="grid grid-cols-1 md:grid-cols-5 gap-4 text-xs">
-                  <div className="p-3.5 bg-neutral-50 border border-black/10 space-y-2">
-                    <div className="flex items-center justify-between">
-                      <span className="font-mono font-bold text-black">CO1 (L3)</span>
-                      <span className="mono-meta text-[10px] text-neutral-500">6 MARKS</span>
-                    </div>
-                    <div className="font-semibold text-neutral-900">Problem & Tech Selection</div>
-                    <p className="text-[11px] text-neutral-600 leading-snug">
-                      SciQ benchmark justification, Bloom's cognitive tiers, Sentence-BERT semantic similarity.
-                    </p>
-                  </div>
-
-                  <div className="p-3.5 bg-neutral-50 border border-black/10 space-y-2">
-                    <div className="flex items-center justify-between">
-                      <span className="font-mono font-bold text-black">CO2 (L3)</span>
-                      <span className="mono-meta text-[10px] text-neutral-500">6 MARKS</span>
-                    </div>
-                    <div className="font-semibold text-neutral-900">Data & Model Pipeline</div>
-                    <p className="text-[11px] text-neutral-600 leading-snug">
-                      1,427 empty support records filtered, PyMuPDF 250-word chunking, Groq LPU + Pydantic schema.
-                    </p>
-                  </div>
-
-                  <div className="p-3.5 bg-neutral-50 border border-black/10 space-y-2">
-                    <div className="flex items-center justify-between">
-                      <span className="font-mono font-bold text-black">CO3 (L4)</span>
-                      <span className="mono-meta text-[10px] text-neutral-500">6 MARKS</span>
-                    </div>
-                    <div className="font-semibold text-neutral-900">Performance Analysis</div>
-                    <p className="text-[11px] text-neutral-600 leading-snug">
-                      ACR, GR, OVR, Cosine Sim metrics, Table III model benchmark and Table IV prompting evaluation.
-                    </p>
-                  </div>
-
-                  <div className="p-3.5 bg-neutral-50 border border-black/10 space-y-2">
-                    <div className="flex items-center justify-between">
-                      <span className="font-mono font-bold text-black">CO4 (L5)</span>
-                      <span className="mono-meta text-[10px] text-neutral-500">6 MARKS</span>
-                    </div>
-                    <div className="font-semibold text-neutral-900">Effectiveness & Reliability</div>
-                    <p className="text-[11px] text-neutral-600 leading-snug">
-                      6-axis psychometric radar, verbatim source evidence quote, failure case analysis & Responsible AI.
-                    </p>
-                  </div>
-
-                  <div className="p-3.5 bg-neutral-50 border border-black/10 space-y-2">
-                    <div className="flex items-center justify-between">
-                      <span className="font-mono font-bold text-black">CO5 (L6)</span>
-                      <span className="mono-meta text-[10px] text-neutral-500">6 MARKS</span>
-                    </div>
-                    <div className="font-semibold text-neutral-900">Application Integration</div>
-                    <p className="text-[11px] text-neutral-600 leading-snug">
-                      FastAPI + React/TS, interactive Postcard Generator, Quiz Mode, Question Bank CRUD & live telemetry.
-                    </p>
-                  </div>
                 </div>
               </div>
             </div>

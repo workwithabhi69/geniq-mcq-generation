@@ -1,27 +1,12 @@
 # GENIQ: Evaluating GenAI for Automatic MCQ Generation
 ## Academic Research Platform & Examination Implementation
-### Course: Generative AI Lab | Course Code: 22311312L | Practical ESE (Max Marks: 30)
+### Course: Generative AI Lab | Course Code: 22311312L
 ### Department of Computer Science and Engineering (AIML), MIT Academy of Engineering, Alandi (D), Pune
 **Pathway 2 — Research-based project: Reproduce, extend or validate a research approach and present experimental evidence.**
 
 ---
 
-## Practical Examination Evaluation Rubric: All 5 Course Outcomes (30 Marks Total)
-The project fulfills the requirements of **Section 7: Practical ESE Evaluation Rubric** of the Generative AI Lab curriculum:
-
-| Criterion | CO Mapping & Bloom's Level | Marks | Key Evidence & Implementation |
-|:---|:---|:---:|:---|
-| **1. Problem Understanding & Technique Selection** | **CO1 (L3)** | **6.0 / 6.0** | Clear assessment bottleneck definition, justification of Generative AI LLMs over rule-based NLP, SciQ science benchmark selection, Bloom's cognitive taxonomy integration. |
-| **2. Data Processing & Model Implementation** | **CO2 (L3)** | **6.0 / 6.0** | SciQ dataset audit (1,427 empty support records removed), 200-sample test benchmark (`seed=42`), PyMuPDF 250-word chunker, Groq LPU + Pydantic schema validation. |
-| **3. Performance Analysis Using Evaluation Metrics** | **CO3 (L4)** | **6.0 / 6.0** | Automated evaluation via ACR, GR, OVR, Latency, and Sentence-BERT Cosine Similarity. Presentation of **TABLE III** (Model Comparison) and **TABLE IV** (Prompting Comparison). |
-| **4. Effectiveness, Reliability & Output Quality** | **CO4 (L5)** | **6.0 / 6.0** | 6-axis psychometric quality radar (Cohen's Kappa = 0.82), verbatim source evidence grounding check, failure case analysis (negative phrasing, distractor overlap), Responsible AI framework. |
-| **5. Application Development & Integration** | **CO5 (L6)** | **6.0 / 6.0** | End-to-end full-stack app (FastAPI + React 18 + Groq LPU + PyMuPDF), Postcard Generator with instant feedback, Quiz Mode with review, Question Bank with "Clear All", Live Analytics. |
-
-> 📖 **Comprehensive Examiner Defense Guide:** See [`docs/rubric_all_5_cos.md`](file:///C:/Users/ag634/.gemini/antigravity/scratch/geniq/docs/rubric_all_5_cos.md) for full point-by-point evidence and oral viva scripts across all 5 criteria.
-
----
-
-## 1. Problem Statement & Motivation (CO1 - Level 3)
+## 1. Problem Statement & Motivation
 ### 1.1 Problem Statement
 Multiple Choice Questions (MCQs) are essential instruments for educational evaluation and psychometric benchmarking. However, creating high-quality assessment items manually is time-consuming, expensive, and subject to question-author fatigue. When using Generative AI models without proper constraints, questions frequently suffer from:
 1. **Factual Hallucinations:** Introducing unsupported assertions not grounded in authoritative course texts.
@@ -40,7 +25,7 @@ Multiple Choice Questions (MCQs) are essential instruments for educational evalu
 
 ---
 
-## 2. Knowledge Source & Dataset Preparation (CO2 - Level 3)
+## 2. Knowledge Source & Dataset Preparation
 ### 2.1 The SciQ Science Dataset
 - **Citation:** Welbl, J., Liu, N. F., & Gardner, M. (2017). *Crowdsourcing Multiple Choice Science Questions*. Proceedings of the 3rd Workshop on Noisy User-generated Text (NUT 2017), EMNLP, pages 94–106.
 - **Access Link:** [https://huggingface.co/datasets/allenai/sciq](https://huggingface.co/datasets/allenai/sciq)
@@ -62,7 +47,7 @@ Multiple Choice Questions (MCQs) are essential instruments for educational evalu
 
 ---
 
-## 3. Technique & System Architecture (CO2 & CO5 - Level 3/6)
+## 3. Technique & System Architecture
 
 ### 3.1 System Overview
 **GENIQ** operates on a modular, decoupled 3-tier architecture designed for high-throughput, psychometrically validated question generation from educational text and PDF documents:
@@ -111,7 +96,7 @@ Multiple Choice Questions (MCQs) are essential instruments for educational evalu
 
 ---
 
-## 4. Controlled Performance Analysis & Metrics (CO3 - Level 4)
+## 4. Controlled Performance Analysis & Metrics
 ### 4.1 Evaluation Metrics Formulated
 1. **Answer Correctness Rate (%):** Normalized exact and substring matching against verified ground truth.
 2. **Context Grounding Rate (%):** Verifying that the cited `source_evidence` and key concept reside directly in the source text.
@@ -145,7 +130,7 @@ Multiple Choice Questions (MCQs) are essential instruments for educational evalu
 
 ---
 
-## 5. Output Quality, Reliability & Responsible AI (CO4 - Level 5)
+## 5. Output Quality, Reliability & Responsible AI
 ### 5.1 Psychometric Quality Review
 - Evaluated on a 1–5 Likert scale across 6 dimensions:
   - Passage Relevance: **96%**
@@ -170,7 +155,7 @@ Multiple Choice Questions (MCQs) are essential instruments for educational evalu
 
 ---
 
-## 6. Application Development & Verification (CO5 - Level 6)
+## 6. Application Development & Verification
 ### 6.1 Interactive Postcard Generator
 - Generates 1, 3, 5, or 10 questions at a time.
 - Renders questions as individual **interactive postcards** with card carousel navigation.
@@ -210,9 +195,8 @@ Open `http://localhost:5173` in your browser.
 
 ---
 
-## 8. ESE Deliverables & Documentation Index
+## 8. Documentation Index
 - **Executable Colab Notebook:** [`research/MCQ_Generation_Research_Experiments.ipynb`](file:///C:/Users/ag634/.gemini/antigravity/scratch/geniq/research/MCQ_Generation_Research_Experiments.ipynb)
-- **Master 5-CO Examination Rubric Guide:** [`docs/rubric_all_5_cos.md`](file:///C:/Users/ag634/.gemini/antigravity/scratch/geniq/docs/rubric_all_5_cos.md)
 - **System Architecture Document:** [`docs/architecture.md`](file:///C:/Users/ag634/.gemini/antigravity/scratch/geniq/docs/architecture.md)
 - **Academic Research Methodology:** [`docs/methodology.md`](file:///C:/Users/ag634/.gemini/antigravity/scratch/geniq/docs/methodology.md)
 - **Quantitative Evaluation Formulas:** [`docs/evaluation.md`](file:///C:/Users/ag634/.gemini/antigravity/scratch/geniq/docs/evaluation.md)
